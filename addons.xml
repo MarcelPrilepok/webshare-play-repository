@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons><addon id="repository.webshare-play" name="Webshare Play Repository" version="1.0.0" provider-name="Webshare Play">
+    <extension point="xbmc.addon.repository">
+        <dir minversion="19.0.0">
+            <info compressed="false">https://marcelprilepok.github.io/webshare-play-repository/addons.xml</info>
+            <checksum>https://marcelprilepok.github.io/webshare-play-repository/addons.xml.md5</checksum>
+            <datadir zip="true">https://marcelprilepok.github.io/webshare-play-repository/</datadir>
+            <hashes>sha256</hashes>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="sk_SK">Inštalácia a aktualizácie Webshare Play</summary>
+        <description lang="sk_SK">Tento repozitár poskytuje doplnok Webshare Play pre Kodi. Súkromný katalóg si používateľ načíta samostatne.</description>
+        <summary lang="en_GB">Install and update Webshare Play</summary>
+        <description lang="en_GB">Kodi repository for Webshare Play. Supply your private catalogue separately.</description>
+        <platform>all</platform>
+        <assets><icon>icon.png</icon></assets>
+    </extension>
+</addon><addon id="plugin.video.webshare-katalog" name="Webshare Play" version="0.10.0" provider-name="Webshare Play">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="sk_SK">Filmy a seriály z lokálneho katalógu</summary>
+        <description lang="sk_SK">Prehliada súkromný katalóg a prehráva súbory dostupné cez účet Webshare. Pri prvej inštalácii vyber vlastný súbor webshare-katalog.sqlite3. Údaje o dostupnosti na streamovacích službách poskytuje JustWatch cez TMDB.</description>
+        <summary lang="en_GB">Movies and TV shows from your local catalogue</summary>
+        <description lang="en_GB">Import your private webshare-katalog.sqlite3 file on first use. A Webshare account is required for playback. Streaming provider data from JustWatch via TMDB.</description>
+        <platform>all</platform>
+        <assets><icon>icon.png</icon></assets>
+    </extension>
+</addon></addons>
