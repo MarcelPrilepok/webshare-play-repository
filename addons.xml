@@ -32,7 +32,7 @@
         <platform>all</platform>
         <assets><icon>icon.png</icon></assets>
     </extension>
-</addon><addon id="service.subtitles.titulky.sk" name="Titulky.com SK/CZ" version="0.1.5" provider-name="Local">
+</addon><addon id="service.subtitles.titulky.sk" name="Titulky.com SK/CZ" version="0.1.6" provider-name="Local">
  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
  <extension point="xbmc.subtitle.module" library="main.py" />
  <extension point="xbmc.addon.metadata">
@@ -40,7 +40,7 @@
   <description lang="sk_SK">Počas prehrávania otvor ponuku titulkov a vyber súbor. Pre titulky vyžadujúce prihlásenie zadaj účet Titulky.com v nastaveniach doplnku.</description>
   <summary lang="en_GB">Slovak and Czech subtitles from Titulky.com</summary>
   <description lang="en_GB">Search subtitles for movies and episodes using a standard account.</description>
-  <news>Overovací kód CAPTCHA sa nad klávesnicou zobrazuje o 60 % väčší. Pôvodnú veľkosť obnovíš vypnutím voľby Zväčšiť obrázok CAPTCHA v nastaveniach doplnku.</news>
+  <news>Presnejšie vyhľadávanie filmov s označením kvality a jazyka v zátvorkách. Pri preloženom názve doplnok overí aj zhodu pod pôvodným názvom filmu.</news>
   <platform>all</platform>
  </extension>
 </addon></addons>
