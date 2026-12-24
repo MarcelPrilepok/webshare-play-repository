@@ -14,6 +14,10 @@ V Kodi otvor **Doplnky → Inštalovať z repozitára → Webshare Play Reposito
 
 Počas prehrávania otvor **Titulky → Stiahnuť titulky**, vyber službu a konkrétne titulky. Vyhľadávanie spúšťaš ručne. Ak Kodi nemá na sťahovanie vybranú češtinu ani slovenčinu, doplnok ponúkne oba jazyky. Pre súbory vyžadujúce prihlásenie zadaj vlastný účet Titulky.com v nastaveniach titulkového doplnku. Heslo sa ukladá lokálne v profile Kodi. Ak Titulky.com po prekročení denného limitu zobrazia obrázok CAPTCHA, opíš kód na klávesnici Kodi a potvrď ho. Tlačidlom Späť zadávanie zrušíš. Pri opakovanej výzve môžeš skúsiť nový obrázok.
 
+Od verzie 0.11.0 si Webshare Play zapamätá posledné ručne stiahnuté textové titulky pre konkrétny súbor filmu alebo epizódy. Pri ďalšom spustení aj pri pokračovaní ich načíta a zapne z profilu Kodi. Iná verzia videa má samostatný výber. Nové titulky vyberieš cez **Titulky → Stiahnuť titulky**. Nahradia predchádzajúce až po stiahnutí. Vypnutie titulkov počas prehrávania nezmaže uložený súbor.
+
+Titulky z obdobia pred aktualizáciou treba vybrať ešte raz. Kópie zostávajú v priečinku `titulky` v profile doplnku na danom zariadení. Nie sú súčasťou zdieľaného katalógu. Doplnok sám nevyhľadáva ani nesťahuje titulky.
+
 Repozitár obsahuje iba doplnky a súbory na ich distribúciu. Súkromný katalóg, prihlasovacie údaje a kľúče doň nepatria. Na prehrávanie použi vlastný účet Webshare. Na vyhľadávanie nových titulov v katalógu nastav vlastný kľúč TMDB.
 
 Používaj iba obsah, ku ktorému máš oprávnený prístup.
