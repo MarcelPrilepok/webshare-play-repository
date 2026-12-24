@@ -8,6 +8,12 @@
 4. Ak v profile Kodi chýba katalóg, doplnok automaticky vytvorí prázdny. Existujúci katalóg aj vlastná cesta k databáze zostanú zachované.
 5. Súkromný súbor `webshare-katalog.sqlite3` môžeš kedykoľvek načítať cez **Nastavenia → Katalóg → Aktualizovať obsah zo súboru**. Pri importe ponechaj cestu k databáze prázdnu.
 
+## Titulky.com SK/CZ
+
+V Kodi otvor **Doplnky → Inštalovať z repozitára → Webshare Play Repository → Titulky → Titulky.com SK/CZ**. Ak už máš doplnok zo ZIP, v časti **Verzie** vyber vydanie z Webshare Play Repository. Inštalátor repozitára stačí použiť raz.
+
+Počas prehrávania otvor **Titulky → Stiahnuť titulky**, vyber službu a konkrétne titulky. Vyhľadávanie spúšťaš ručne. Ak Kodi nemá na sťahovanie vybranú češtinu ani slovenčinu, doplnok ponúkne oba jazyky. Pre súbory vyžadujúce prihlásenie zadaj vlastný účet Titulky.com v nastaveniach titulkového doplnku. Heslo sa ukladá lokálne v profile Kodi.
+
 Repozitár obsahuje iba doplnky a súbory na ich distribúciu. Súkromný katalóg, prihlasovacie údaje a kľúče doň nepatria. Na prehrávanie použi vlastný účet Webshare. Na vyhľadávanie nových titulov v katalógu nastav vlastný kľúč TMDB.
 
 Používaj iba obsah, ku ktorému máš oprávnený prístup.
