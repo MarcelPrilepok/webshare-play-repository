@@ -10,6 +10,8 @@
 
 ## Titulky.com SK/CZ
 
+V Kodi 20 a novšom spolupracujú Webshare Play od verzie 0.11.1 a Titulky.com SK/CZ od verzie 0.1.8. Keď otvoríš vyhľadávanie titulkov, doplnok skúsi dostupné anglické, slovenské a české názvy z katalógu. Zohľadní rok filmu alebo sériu a epizódu seriálu. Každú verziu titulkov zobrazí iba raz. Ak zadáš vlastný názov, vyhľadá ho samostatne.
+
 V Kodi otvor **Doplnky → Inštalovať z repozitára → Webshare Play Repository → Titulky → Titulky.com SK/CZ**. Ak už máš doplnok zo ZIP, v časti **Verzie** vyber vydanie z Webshare Play Repository. Inštalátor repozitára stačí použiť raz.
 
 Počas prehrávania otvor **Titulky → Stiahnuť titulky**, vyber službu a konkrétne titulky. Vyhľadávanie spúšťaš ručne. Ak Kodi nemá na sťahovanie vybranú češtinu ani slovenčinu, doplnok ponúkne oba jazyky. Pre súbory vyžadujúce prihlásenie zadaj vlastný účet Titulky.com v nastaveniach titulkového doplnku. Heslo sa ukladá lokálne v profile Kodi. Ak Titulky.com po prekročení denného limitu zobrazia obrázok CAPTCHA, opíš kód na klávesnici Kodi a potvrď ho. Tlačidlom Späť zadávanie zrušíš. Pri opakovanej výzve môžeš skúsiť nový obrázok. Od verzie 0.1.5 je kód predvolene zväčšený o 60 %. Ak sú okraje kódu orezané, v nastaveniach Titulky.com SK/CZ vypni voľbu Zväčšiť obrázok CAPTCHA. Od verzie 0.1.6 doplnok pri vyhľadávaní filmov rozpozná aj názvy s príponami ako [4k 2160p][Esp]. Pri ručnom hľadaní stačí zadať názov filmu a prípadne rok.

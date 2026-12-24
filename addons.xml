@@ -16,7 +16,7 @@
         <platform>all</platform>
         <assets><icon>icon.png</icon></assets>
     </extension>
-</addon><addon id="plugin.video.webshare-katalog" name="Webshare Play" version="0.11.0" provider-name="Webshare Play">
+</addon><addon id="plugin.video.webshare-katalog" name="Webshare Play" version="0.11.1" provider-name="Webshare Play">
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -32,7 +32,7 @@
         <platform>all</platform>
         <assets><icon>icon.png</icon></assets>
     </extension>
-</addon><addon id="service.subtitles.titulky.sk" name="Titulky.com SK/CZ" version="0.1.7" provider-name="Local">
+</addon><addon id="service.subtitles.titulky.sk" name="Titulky.com SK/CZ" version="0.1.8" provider-name="Local">
  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
  <extension point="xbmc.subtitle.module" library="main.py" />
  <extension point="xbmc.addon.metadata">
@@ -40,7 +40,7 @@
   <description lang="sk_SK">Počas prehrávania otvor ponuku titulkov a vyber súbor. Pre titulky vyžadujúce prihlásenie zadaj účet Titulky.com v nastaveniach doplnku.</description>
   <summary lang="en_GB">Slovak and Czech subtitles from Titulky.com</summary>
   <description lang="en_GB">Search subtitles for movies and episodes using a standard account.</description>
-  <news>V nastaveniach otvor časť Informácie. Nájdeš tam verziu doplnku a históriu zmien od prvého vydania.</news>
+  <news>Pri prehrávaní z Webshare Play 0.11.1 doplnok vyhľadá titulky podľa dostupných anglických, slovenských a českých názvov z katalógu. Výsledky zlúči bez duplicít. Vlastný vyhľadávací text má prednosť.</news>
   <platform>all</platform>
  </extension>
 </addon></addons>
