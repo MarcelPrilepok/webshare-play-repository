@@ -16,7 +16,7 @@
         <platform>all</platform>
         <assets><icon>icon.png</icon></assets>
     </extension>
-</addon><addon id="plugin.video.webshare-katalog" name="Webshare Play" version="0.12.10" provider-name="Webshare Play">
+</addon><addon id="plugin.video.webshare-katalog" name="Webshare Play" version="0.12.11" provider-name="Webshare Play">
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
     </requires>
