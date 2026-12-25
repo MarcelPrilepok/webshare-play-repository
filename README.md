@@ -4,7 +4,7 @@
 
 1. V Kodi otvor **Doplnky → Inštalovať zo súboru ZIP** a vyber stiahnutý súbor `repository.webshare-play-1.0.0.zip`.
 2. Vyber **Inštalovať z repozitára → Webshare Play Repository → Video doplnky → Webshare Play**. Ak máš staršiu inštaláciu zo ZIP, v detaile doplnku otvor **Verzie** a zvoľ verziu z tohto repozitára.
-3. Pre automatické aktualizácie ponechaj v Kodi povolené aktualizácie doplnku.
+3. Od verzie 0.12.1 Webshare Play po štarte skontroluje aj aktualizácie nainštalovaného doplnku Titulky.com SK/CZ. V **Nastavenia → Informácie** spustíš aj ručnú kontrolu. Ak chceš každú inštaláciu potvrdiť, v **Nastavenia Kodi → Systém → Doplnky → Aktualizácie** zvoľ iba upozornenia bez inštalácie.
 4. Ak v profile Kodi chýba katalóg, doplnok automaticky vytvorí prázdny. Existujúci katalóg aj vlastná cesta k databáze zostanú zachované.
 5. Súkromný súbor `webshare-katalog.sqlite3` môžeš kedykoľvek načítať cez **Nastavenia → Katalóg → Aktualizovať obsah zo súboru**. Pri importe ponechaj cestu k databáze prázdnu.
 
