@@ -43,7 +43,7 @@
   <news>Pri prehrávaní z Webshare Play 0.11.1 doplnok vyhľadá titulky podľa dostupných anglických, slovenských a českých názvov z katalógu. Výsledky zlúči bez duplicít. Vlastný vyhľadávací text má prednosť.</news>
   <platform>all</platform>
  </extension>
-</addon><addon id="plugin.video.kopilottv" name="kopilotTV" version="0.1.4" provider-name="kopilotTV">
+</addon><addon id="plugin.video.kopilottv" name="kopilotTV" version="0.1.5" provider-name="kopilotTV">
     <requires>
         <import addon="xbmc.python" version="3.0.1"/>
         <import addon="inputstream.adaptive"/>
