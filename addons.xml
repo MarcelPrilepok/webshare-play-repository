@@ -43,4 +43,21 @@
   <news>Pri prehrávaní z Webshare Play 0.11.1 doplnok vyhľadá titulky podľa dostupných anglických, slovenských a českých názvov z katalógu. Výsledky zlúči bez duplicít. Vlastný vyhľadávací text má prednosť.</news>
   <platform>all</platform>
  </extension>
+</addon><addon id="plugin.video.kopilottv" name="kopilotTV" version="0.1.3" provider-name="kopilotTV">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="inputstream.adaptive"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="sk_SK">Filmy a seriály z tvojho IPTV s triedením podľa TMDB</summary>
+        <summary lang="en_GB">Movies and series from your IPTV, organised with TMDB data</summary>
+        <description lang="sk_SK">Prehliada filmy a seriály od poskytovateľa Xtream Codes podľa hodnotenia, roku, žánru, hercov a ďalších údajov. Tento produkt používa TMDB API, ale nie je schválený ani certifikovaný spoločnosťou TMDB.</description>
+        <description lang="en_GB">Browse movies and series of an Xtream Codes provider by rating, year, genre, cast and more. This product uses the TMDB API but is not endorsed or certified by TMDB.</description>
+        <platform>all</platform>
+        <assets><icon>icon.png</icon></assets>
+    </extension>
 </addon></addons>

@@ -22,6 +22,12 @@ Od verzie 0.11.0 si Webshare Play zapamätá posledné ručne stiahnuté textov�
 
 Titulky z obdobia pred aktualizáciou treba vybrať ešte raz. Kópie zostávajú v priečinku `titulky` v profile doplnku na danom zariadení. Nie sú súčasťou zdieľaného katalógu. Doplnok sám nevyhľadáva ani nesťahuje titulky.
 
+## kopilotTV
+
+Prehliada filmy a seriály z vlastného účtu IPTV typu Xtream Codes podľa hodnotenia, roku, žánru a hercov. V Kodi otvor **Doplnky → Inštalovať z repozitára → Webshare Play Repository → Video doplnky → kopilotTV**. V nastaveniach vyplň adresu servera, meno, heslo a vlastný kľúč TMDB. Potom cez **Nastavenia → Katalóg → Načítať katalóg zo súboru** načítaj svoj súkromný katalóg.
+
+Tento produkt používa TMDB API, ale nie je schválený ani certifikovaný spoločnosťou TMDB.
+
 Repozitár obsahuje iba doplnky a súbory na ich distribúciu. Súkromný katalóg, prihlasovacie údaje a kľúče doň nepatria. Na prehrávanie použi vlastný účet Webshare. Na vyhľadávanie nových titulov v katalógu nastav vlastný kľúč TMDB.
 
 Používaj iba obsah, ku ktorému máš oprávnený prístup.
