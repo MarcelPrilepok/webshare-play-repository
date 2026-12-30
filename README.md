@@ -16,6 +16,8 @@ V Kodi otvor **Doplnky → Inštalovať z repozitára → Webshare Play Reposito
 
 Počas prehrávania otvor **Titulky → Stiahnuť titulky**, vyber službu a konkrétne titulky. Vyhľadávanie spúšťaš ručne. Ak Kodi nemá na sťahovanie vybranú češtinu ani slovenčinu, doplnok ponúkne oba jazyky. Pre súbory vyžadujúce prihlásenie zadaj vlastný účet Titulky.com v nastaveniach titulkového doplnku. Heslo sa ukladá lokálne v profile Kodi. Ak Titulky.com po prekročení denného limitu zobrazia obrázok CAPTCHA, opíš kód na klávesnici Kodi a potvrď ho. Tlačidlom Späť zadávanie zrušíš. Pri opakovanej výzve môžeš skúsiť nový obrázok. Od verzie 0.1.5 je kód predvolene zväčšený o 60 %. Ak sú okraje kódu orezané, v nastaveniach Titulky.com SK/CZ vypni voľbu Zväčšiť obrázok CAPTCHA. Od verzie 0.1.6 doplnok pri vyhľadávaní filmov rozpozná aj názvy s príponami ako [4k 2160p][Esp]. Pri ručnom hľadaní stačí zadať názov filmu a prípadne rok.
 
+Od verzie 0.1.9 sú titulky zoradené podľa zhody s prehrávaným súborom a doplnok prehľadá aj ďalšie strany výsledkov. Rozpozná názvy s číslom na konci, napríklad Blade Runner 2049, dvojepizódy S02E05E06 a titulky v kódovaní UTF-16.
+
 Verziu doplnku Titulky.com SK/CZ nájdeš v jeho nastaveniach v časti Informácie. Tlačidlom História zmien otvoríš prehľad všetkých vydaní aj bez internetu.
 
 Od verzie 0.11.0 si Webshare Play zapamätá posledné ručne stiahnuté textové titulky pre konkrétny súbor filmu alebo epizódy. Pri ďalšom spustení aj pri pokračovaní ich načíta a zapne z profilu Kodi. Iná verzia videa má samostatný výber. Nové titulky vyberieš cez **Titulky → Stiahnuť titulky**. Nahradia predchádzajúce až po stiahnutí. Vypnutie titulkov počas prehrávania nezmaže uložený súbor.
